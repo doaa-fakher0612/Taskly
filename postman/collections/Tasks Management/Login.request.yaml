@@ -1,0 +1,33 @@
+$kind: http-request
+url: "{{base_url}}/auth/v1/token?grant_type=password"
+method: POST
+headers:
+  Content-Type: application/json
+  apikey: "{{api_key}}"
+  "": ""
+queryParams:
+  grant_type: password
+body:
+  type: json
+  content: |-
+    {
+        "email": "mahmoud.taha.dev@gmail.com",
+        "password": "@User1234"
+    }
+
+    // {
+    //     "email": "sayed.mt.dev@gmail.com",
+    //     "password": "hopa1234"
+    // }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      let response = pm.response.json();
+
+      pm.environment.set("access_token", response.access_token);
+      pm.environment.set("refresh_token", response.refresh_token);
+      pm.environment.set("user_id", response.user.id);
+    language: text/javascript
+order: 2000

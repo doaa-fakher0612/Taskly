@@ -1,0 +1,20 @@
+$kind: http-request
+description: Returns a paginated list of epics from the public.epics table, filtered by project_id. Uses PostgREST limit/offset pagination. Replace the sample project UUID with the selected project ID.
+url: "{{base_url}}/rest/v1/epics?project_id=eq.298be621-59c7-4a62-ad2c-e640ff72135f&limit=2&offset=0"
+method: GET
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+  Prefer: count=exact
+queryParams:
+  project_id: eq.298be621-59c7-4a62-ad2c-e640ff72135f
+  limit: "2"
+  offset: "0"
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+settings: {}
+order: 13000

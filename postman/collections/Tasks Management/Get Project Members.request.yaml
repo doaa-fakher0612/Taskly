@@ -1,0 +1,17 @@
+$kind: http-request
+description: Returns membership rows from public.project_members for the selected project. Includes user_id and role. The authenticated caller must be a member of the project; RLS controls access.
+url: "{{base_url}}/rest/v1/project_members?project_id=eq.298be621-59c7-4a62-ad2c-e640ff72135f"
+method: GET
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+queryParams:
+  project_id: eq.298be621-59c7-4a62-ad2c-e640ff72135f
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+settings: {}
+order: 16000

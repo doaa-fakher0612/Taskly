@@ -1,0 +1,14 @@
+name: New Environment
+values:
+  - key: base_url
+    value: ''
+  - key: api_key
+    value: ''
+  - key: frontend_origin
+    value: ''
+  - key: access_token
+    value: ''
+  - key: refresh_token
+    value: ''
+  - key: user_id
+    value: ''

@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{base_url}}/rest/v1/rpc/get_tasks_calendar_stats"
+method: POST
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "p_start_date": "2026-11-01",
+      "p_end_date": "2026-11-30",
+      "p_project_id": null,
+      "p_status": null
+    }
+auth:
+  type: noauth
+order: 24000

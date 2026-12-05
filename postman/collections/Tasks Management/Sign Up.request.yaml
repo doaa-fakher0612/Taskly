@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{base_url}}/auth/v1/signup"
+method: POST
+headers:
+  Content-Type: application/json
+  apikey: "{{api_key}}"
+body:
+  type: json
+  content: |-
+    {
+        "email":"test666@gmail.com",
+        "password":"Password123!",
+        "data": {
+          "name": "Mahmoud Taha",
+          "department": "Frontend"
+        }
+      }
+auth:
+  type: noauth
+order: 1000

@@ -1,0 +1,17 @@
+$kind: http-request
+description: Returns rows from public.tasks linked to the selected epic. RLS ensures the authenticated caller can only read tasks in projects they belong to.
+url: "{{base_url}}/rest/v1/tasks?epic_id=eq.5360f7b4-5be0-4ca0-b0cc-31bff72434dd"
+method: GET
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+queryParams:
+  epic_id: eq.5360f7b4-5be0-4ca0-b0cc-31bff72434dd
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+settings: {}
+order: 21000

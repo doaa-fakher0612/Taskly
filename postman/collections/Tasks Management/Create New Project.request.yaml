@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{base_url}}/rest/v1/projects"
+method: POST
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "name": "Test new project 444",
+        "description": "All design & implementation tasks"
+      }
+auth:
+  type: noauth
+order: 8000
