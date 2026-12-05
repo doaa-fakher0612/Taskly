@@ -1,5 +1,5 @@
-import Header from '../../../components/layout/Header'
-import SignUpForm from '../components/SignUpForm'
+
+import SignUpForm from "../components/SignUpForm";
 export default function SignUpPage() {
   return (
     <>
