@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{base_url}}/rest/v1/epics"
+method: POST
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "title": "Epic 8888",
+        "description": "All design & implementation tasks 6666",
+        "assignee_id": "{{user_id}}",
+        "project_id": "298be621-59c7-4a62-ad2c-e640ff72135f",
+        "deadline": "2025-12-20"
+      }
+auth:
+  type: noauth
+order: 11000

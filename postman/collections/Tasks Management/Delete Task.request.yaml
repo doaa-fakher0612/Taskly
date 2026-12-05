@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{base_url}}/rest/v1/tasks?id=eq.a61d0d50-4073-46a4-b484-9124538c104c"
+method: DELETE
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+queryParams:
+  id: eq.a61d0d50-4073-46a4-b484-9124538c104c
+body:
+  type: json
+  content: |-
+    {
+      "project_id": "298be621-59c7-4a62-ad2c-e640ff72135f",
+      "epic_id": "5360f7b4-5be0-4ca0-b0cc-31bff72434dd",
+      "title": "Implement login validation",
+      "description": "Add client-side and server-side validation",
+      "assignee_id": "{{user_id}}",
+      "due_date": "2026-02-10T12:00:00Z",
+      "status": "TO_DO"
+    }
+auth:
+  type: noauth
+order: 18000

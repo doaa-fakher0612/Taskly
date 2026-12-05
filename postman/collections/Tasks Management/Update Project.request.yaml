@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{base_url}}/rest/v1/projects?id=eq.8c9aec99-2c69-4d39-b3e4-ae0e4f0fa18b"
+method: PATCH
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+queryParams:
+  id: eq.8c9aec99-2c69-4d39-b3e4-ae0e4f0fa18b
+body:
+  type: json
+  content: |-
+    {
+        "name": "Updated Project Name",
+        "description": "Updated project description here."
+    }
+auth:
+  type: noauth
+order: 9000

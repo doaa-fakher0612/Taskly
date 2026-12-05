@@ -1,0 +1,34 @@
+$kind: http-request
+description: Returns rows from public.tasks for the selected project. Supports filtering by status, title, task UUID, and pagination. RLS ensures the authenticated caller can only read tasks in projects they belong to.
+url: "{{base_url}}/rest/v1/tasks?project_id=eq.298be621-59c7-4a62-ad2c-e640ff72135f"
+method: GET
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+  Prefer: count=exact
+queryParams:
+  - key: project_id
+    value: eq.298be621-59c7-4a62-ad2c-e640ff72135f
+  - key: status
+    value: eq.TO_DO
+    disabled: true
+  - key: title
+    value: ilike.%25login%25
+    disabled: true
+  - key: id
+    value: eq.a61d0d50-4073-46a4-b484-9124538c104c
+    disabled: true
+  - key: limit
+    value: "1"
+    disabled: true
+  - key: offset
+    value: "0"
+    disabled: true
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+settings: {}
+order: 20000

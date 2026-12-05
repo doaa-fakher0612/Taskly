@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{base_url}}/auth/v1/user"
+method: GET
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+settings: {}
+order: 6000

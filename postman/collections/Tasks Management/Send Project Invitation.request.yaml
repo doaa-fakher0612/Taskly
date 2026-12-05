@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{base_url}}/functions/v1/send-invite-email"
+method: POST
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Origin: "{{frontend_origin}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "project_id": "{{project_id}}",
+      "email": "new.person@example.com",
+      "role": "member"
+    }
+auth:
+  type: noauth
+order: 22000

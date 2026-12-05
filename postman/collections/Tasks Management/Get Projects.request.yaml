@@ -1,0 +1,15 @@
+$kind: http-request
+description: Returns only projects where the signed-in user has a project_members row. The user ID is derived from the JWT (auth.uid()); do not pass user_id. GET /rest/v1/rpc/get_projects takes no parameters and returns project fields plus the caller's role.
+url: "{{base_url}}/rest/v1/rpc/get_projects"
+method: GET
+headers:
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+settings: {}
+order: 10000

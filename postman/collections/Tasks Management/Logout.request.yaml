@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{base_url}}/auth/v1/logout"
+method: POST
+headers:
+  Content-Type: application/json
+  apikey: "{{api_key}}"
+  Authorization: Bearer {{access_token}}
+body:
+  type: json
+  content: |-
+    {
+        "password": "test123"
+    }
+auth:
+  type: noauth
+order: 5000
