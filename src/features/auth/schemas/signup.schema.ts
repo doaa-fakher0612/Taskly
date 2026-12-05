@@ -7,8 +7,11 @@ export const signupSchema = z.object({
         min(3, { error: "Name must be at least 3 characters" })
         .max(50, { error: "Name must be at most 50 characters" })
         .regex(/^[\p{L}]+(?: [\p{L}]+)*$/u, { error: "Name can contain letters and single spaces only" }),
+        
     email: z.string().email({ error: "Please enter a valid email address" }),
+
     jobTitle: z.string().max(50, { error: "Job title must be at most 50 characters" }).optional(),
+
     password: z.string().
         min(8, { error: "Password must be at least 8 characters" }).
         max(64, { error: "Password must be at most 64 characters" }).
